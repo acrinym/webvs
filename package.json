@@ -56,7 +56,7 @@
     "typedoc": "^0.11.1",
     "typemoq": "^2.1.0",
     "typescript": "^2.7.1",
-    "webpack": "^3.11.0",
+    "webpack": "^5.113.0",
     "webpack-serve": "^4.0.0"
   }
 }
